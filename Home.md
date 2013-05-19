@@ -4,7 +4,7 @@ The purpose of this project is to create a C# class library that will be able to
 
 ### What's inside
 
-`UsbDevicesDotNet` .NET 2.0 class library that uses Setup API to enumerate all USB devices attached to local computer.
+`UsbDevicesDotNet` is a .NET 2.0 class library that uses Setup API to enumerate all USB devices attached to local computer.
 
 `UsbDevices` is a simple command line program that demonstrates usage of `UsbDevicesDotNet` class library.
 
